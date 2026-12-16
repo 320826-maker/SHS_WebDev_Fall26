@@ -103,7 +103,8 @@
 
 <body>
 
-   <!-- Navigation Bar -->
+  
+<!-- Navigation Bar -->
 <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #050B24;">
     <div class="container-fluid">
 
@@ -122,15 +123,43 @@
         <div class="collapse navbar-collapse" id="collapsibleNavbar">
 
             <div class="navbar-nav ms-auto">
-                <a href="index.html" class="nav-link active" aria-current="page">Home</a>
+
+                <a href="index.html" class="nav-link active">Home</a>
                 <a href="list.html" class="nav-link">Favorites</a>
                 <a href="aboutMe.html" class="nav-link">Information</a>
                 <a href="mailto:mtassy10@gmail.com" class="nav-link">Contact</a>
-            </div>
 
+                <!-- Dropdown Menu -->
+                <div class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" 
+                       id="navbarDropdown" role="button"
+                       data-bs-toggle="dropdown" aria-expanded="false">
+                        More
+                    </a>
+
+                    <ul class="dropdown-menu dropdown-menu-end"
+                        aria-labelledby="navbarDropdown">
+
+                        <li>
+                            <a class="dropdown-item" href="index.html">Home</a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="list.html">Favorites</a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="aboutMe.html">Information</a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
         </div>
     </div>
 </nav>
+
     <!-- Header -->
     <header class="p-5 text-center">
         <h1>Welcome to My Website!</h1>
