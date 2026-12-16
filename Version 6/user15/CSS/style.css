@@ -1,0 +1,445 @@
+
+/* =================================
+   GIRL IN PIECES - VERSION 6.0
+   TASNEEM'S FAN WEBSITE
+================================= */
+
+/* GENERAL SETTINGS */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #171114;
+    color: #eadde0;
+    font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: 'DM Serif Display', serif;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background-color: #21171c;
+    border-bottom: 1px solid #58343f;
+    padding: 15px;
+}
+
+.navbar-brand {
+    color: #e7a6b5 !important;
+    font-family: 'Special Elite', cursive;
+    font-size: 1.3rem;
+}
+
+.nav-link {
+    color: #eadde0 !important;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #e7a6b5 !important;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 75px 0;
+    background: linear-gradient(
+        120deg,
+        #21171c,
+        #39202b,
+        #171114
+    );
+}
+
+.hero h1 {
+    font-size: clamp(4rem, 9vw, 7rem);
+    color: #e7a6b5;
+    line-height: 1;
+    animation: fadeIn 1s ease;
+}
+
+.hero-description {
+    max-width: 490px;
+    color: #d2bfc5;
+    line-height: 1.9;
+    margin-top: 25px;
+}
+
+.eyebrow {
+    font-family: 'Special Elite', cursive;
+    color: #d99baa;
+    letter-spacing: 3px;
+    font-size: 0.85rem;
+}
+
+.author {
+    color: #d99baa;
+    letter-spacing: 3px;
+    font-size: 0.85rem;
+}
+
+/* BUTTONS */
+
+.pink-button {
+    display: inline-block;
+    background-color: #b96f83;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    margin-top: 15px;
+    transition: 0.3s;
+    border-radius: 3px;
+}
+
+.pink-button:hover {
+    background-color: #d18b9e;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* BOOK COVER */
+
+.book-cover {
+    width: 290px;
+    max-width: 100%;
+    border: 5px solid #eadde0;
+    box-shadow: 10px 15px 30px #00000080;
+    transform: rotate(2deg);
+    transition: 0.4s;
+}
+
+.book-cover:hover {
+    transform: rotate(0deg) scale(1.04);
+}
+
+.image-caption {
+    color: #d99baa;
+    margin-top: 20px;
+    font-family: 'Special Elite', cursive;
+}
+
+/* INTRODUCTION SECTION */
+
+.intro-section {
+    padding: 90px 0;
+    background-color: #21171c;
+}
+
+.section-heading {
+    max-width: 650px;
+}
+
+.section-heading h2 {
+    font-size: 2.8rem;
+    color: #e7a6b5;
+    margin-bottom: 20px;
+}
+
+.section-heading p {
+    color: #d2bfc5;
+    line-height: 1.9;
+}
+
+/* BOOTSTRAP FEATURE CARDS */
+
+.feature-card {
+    height: 100%;
+    padding: 15px;
+    background-color: #302029;
+    border: 1px solid #58343f;
+    color: #eadde0;
+    transition: 0.3s;
+    border-radius: 4px;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    background-color: #392530;
+    box-shadow: 5px 10px 20px #00000040;
+}
+
+.feature-card i {
+    color: #d99baa;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.feature-card h3 {
+    color: #e7a6b5;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    color: #d2bfc5;
+    line-height: 1.7;
+}
+
+.card-link {
+    color: #e7a6b5;
+    text-decoration: none;
+}
+
+.card-link:hover {
+    color: white;
+}
+
+/* BOOK DETAILS SECTION */
+
+.book-section {
+    padding: 90px 0;
+    background-color: #171114;
+}
+
+.book-section h2 {
+    font-size: 2.8rem;
+    color: #e7a6b5;
+    margin-bottom: 20px;
+}
+
+.book-section p {
+    color: #d2bfc5;
+    line-height: 1.9;
+}
+
+/* PAPER NOTE */
+
+.paper-note {
+    background-color: #e8c7cd;
+    color: #38242b;
+    padding: 40px;
+    box-shadow: 8px 10px 25px #00000050;
+    transform: rotate(-1deg);
+    transition: 0.3s;
+}
+
+.paper-note:hover {
+    transform: rotate(0deg);
+}
+
+.paper-note h3 {
+    font-size: 2.4rem;
+    color: #38242b;
+}
+
+.paper-note p {
+    color: #38242b;
+    line-height: 1.8;
+}
+
+.note-label {
+    font-family: 'Special Elite', cursive;
+    letter-spacing: 2px;
+}
+
+/* BOOTSTRAP ACCORDION */
+
+.faq-section {
+    background-color: #21171c;
+    padding: 80px 0;
+}
+
+.faq-section h2 {
+    color: #e7a6b5;
+    font-family: 'DM Serif Display', serif;
+    font-size: 2.8rem;
+}
+
+.accordion-item {
+    background-color: #302029;
+    color: #eadde0;
+    border: 1px solid #58343f;
+}
+
+.accordion-button {
+    background-color: #302029;
+    color: #e7a6b5;
+    font-family: 'Inter', sans-serif;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #49303d;
+    color: #f1c1ce;
+    box-shadow: none;
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+}
+
+.accordion-button::after {
+    filter: brightness(0) invert(1);
+}
+
+.accordion-body {
+    background-color: #21171c;
+    color: #d2bfc5;
+    line-height: 1.8;
+}
+
+/* FINAL SECTION */
+
+.final-section {
+    padding: 90px 20px;
+    background-color: #302029;
+    text-align: center;
+}
+
+.final-section h2 {
+    font-size: 2.8rem;
+    color: #e7a6b5;
+    margin-bottom: 20px;
+}
+
+.final-section p {
+    color: #d2bfc5;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 30px;
+    text-align: center;
+    background-color: #110d10;
+    color: #a9919a;
+    font-size: 0.85rem;
+}
+
+.footer p:first-child {
+    font-family: 'Special Elite', cursive;
+    color: #d99baa;
+    font-size: 1.2rem;
+}
+
+/* GENERAL PAGE ELEMENTS
+   FOR THE OTHER WEBSITE PAGES */
+
+.page-header {
+    background-color: #302029;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.page-header h1 {
+    color: #e7a6b5;
+    font-size: 3.5rem;
+}
+
+.content-section {
+    padding: 70px 0;
+    background-color: #21171c;
+}
+
+.content-section h2 {
+    color: #e7a6b5;
+}
+
+.content-section p {
+    color: #d2bfc5;
+    line-height: 1.9;
+}
+
+/* IMAGE GALLERY */
+
+.gallery-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border: 3px solid #58343f;
+    transition: 0.3s;
+}
+
+.gallery-image:hover {
+    transform: scale(1.03);
+}
+
+/* TABLES */
+
+.table-custom {
+    color: #eadde0;
+    background-color: #302029;
+}
+
+.table-custom th {
+    background-color: #49303d;
+    color: #e7a6b5;
+}
+
+.table-custom td {
+    color: #eadde0;
+}
+
+/* LISTS */
+
+.content-list li {
+    color: #d2bfc5;
+    padding: 8px;
+    line-height: 1.7;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .hero {
+        text-align: center;
+        padding: 60px 20px;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero h1 {
+        font-size: 4rem;
+    }
+
+    .book-section,
+    .intro-section,
+    .content-section {
+        padding: 60px 20px;
+    }
+
+    .section-heading h2,
+    .book-section h2,
+    .final-section h2 {
+        font-size: 2.2rem;
+    }
+
+    .page-header h1 {
+        font-size: 2.7rem;
+    }
+
+    .paper-note {
+        padding: 25px;
+    }
+}
